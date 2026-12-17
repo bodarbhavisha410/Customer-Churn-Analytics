@@ -1,0 +1,23 @@
+
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sensitive or large datasets
+data/raw/
+data/processed/
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
